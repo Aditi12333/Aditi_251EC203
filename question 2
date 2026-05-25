@@ -1,0 +1,9 @@
+module top_module (input A , input B ,input C , output X, output Y);
+    wire a,b,c;
+    assign a = A^B ;
+    assign b = A&B;
+    assign X = C^a ;
+    assign c = C&a ;
+    assign Y = b | c;
+    
+endmodule 
